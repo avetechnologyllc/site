@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BASEURL: "/site"
+  BASEURL: ""
 
 jobs:
   build:
